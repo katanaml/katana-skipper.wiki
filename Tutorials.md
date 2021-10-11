@@ -26,6 +26,8 @@ Videos on YouTube:
 
 [MLOps: Sharing Model Across Services](https://www.youtube.com/watch?v=wk05bA5edXs)
 
+[MLOps: Scaling TensorFlow Model on Kubernetes](https://www.youtube.com/watch?v=tqXe7USsfoQ)
+
 Articles:
 
 [ML Pipeline End-to-End Solution, article on Towards Data Science](https://towardsdatascience.com/ml-pipeline-end-to-end-solution-5889690abbd8)
