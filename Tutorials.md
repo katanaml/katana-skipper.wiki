@@ -28,6 +28,8 @@ Videos on YouTube:
 
 [MLOps: Scaling TensorFlow Model on Kubernetes](https://www.youtube.com/watch?v=tqXe7USsfoQ)
 
+[Running Kubernetes on Oracle Cloud OCI](https://www.youtube.com/watch?v=u_myDvP3RxE)
+
 Articles:
 
 [ML Pipeline End-to-End Solution, article on Towards Data Science](https://towardsdatascience.com/ml-pipeline-end-to-end-solution-5889690abbd8)
