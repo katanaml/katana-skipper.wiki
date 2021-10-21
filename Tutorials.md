@@ -34,4 +34,4 @@ Articles:
 
 [ML Pipeline End-to-End Solution, article on Towards Data Science](https://towardsdatascience.com/ml-pipeline-end-to-end-solution-5889690abbd8)
 
-[MLOps with Kubernetes, RabbitMQ and FastAPI](https://towardsdatascience.com/mlops-with-kubernetes-rabbitmq-and-fastapi-b67d82e35fa4)
+[MLOps with Kubernetes, RabbitMQ and FastAPI, article on Towards Data Science](https://towardsdatascience.com/mlops-with-kubernetes-rabbitmq-and-fastapi-b67d82e35fa4)
