@@ -30,6 +30,8 @@ Videos on YouTube:
 
 [Running Kubernetes on Oracle Cloud OCI](https://www.youtube.com/watch?v=u_myDvP3RxE)
 
+[MLOps: Extend Skipper ML Services](https://www.youtube.com/watch?v=nXHDSehjxV0)
+
 Articles:
 
 [ML Pipeline End-to-End Solution, article on Towards Data Science](https://towardsdatascience.com/ml-pipeline-end-to-end-solution-5889690abbd8)
