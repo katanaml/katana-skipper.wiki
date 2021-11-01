@@ -32,6 +32,8 @@ Videos on YouTube:
 
 [MLOps: Extend Skipper ML Services](https://www.youtube.com/watch?v=nXHDSehjxV0)
 
+[BIY Workflow with FastAPI, Python and Skipper](https://www.youtube.com/watch?v=Xx5mrRMRXKQ)
+
 Articles:
 
 [ML Pipeline End-to-End Solution, article on Towards Data Science](https://towardsdatascience.com/ml-pipeline-end-to-end-solution-5889690abbd8)
