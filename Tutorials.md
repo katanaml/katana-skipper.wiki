@@ -34,6 +34,8 @@ Videos on YouTube:
 
 [BIY Workflow with FastAPI, Python and Skipper](https://www.youtube.com/watch?v=Xx5mrRMRXKQ)
 
+[Python Numpy Array in ML Services](https://www.youtube.com/watch?v=L3sA5brOI0w)
+
 Articles:
 
 [ML Pipeline End-to-End Solution, article on Towards Data Science](https://towardsdatascience.com/ml-pipeline-end-to-end-solution-5889690abbd8)
